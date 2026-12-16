@@ -4,7 +4,9 @@
 Intelligence and Data Science. Experienced in developing, training, and improving machine learning
 models, including generative AI solutions.<p/>
 
-- 🌱 I’m currently learning **Machine Learning**;
+- 🔭 Currently working on computer vision at scale: face recognition pipelines, vector search and embedding evaluation;
+  
+- 🌱 Exploring score normalization and threshold calibration for 1:N retrieval;
 
 - 👨‍💻 All of my projects are available at [https://github.com/gravena74](https://github.com/gravena74);
 
