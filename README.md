@@ -8,7 +8,7 @@
 
 - 📝 I regularly write articles on [https://dev.to/gravena74](https://dev.to/gravena74);
 
-- 📄 Know about my experiences [www.linkedin.com/in/joao-gravena](www.linkedin.com/in/joao-gravena).
+- 📄 Know about my experiences [www.linkedin.com/in/joao-gravena](https://www.linkedin.com/in/joao-gravena/).
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
